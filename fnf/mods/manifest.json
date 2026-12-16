@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "mods": [
+    {
+      "id": "shucks",
+      "title": "Shucks V2",
+      "description": "Play the App Storage-hosted Shucks V2 browser build.",
+      "entry": "/fnf-assets/runtime/mods/shucks/index.html",
+      "accent": "from-red-600 to-orange-500",
+      "icon": "🔥"
+    },
+    {
+      "id": "silly-billy",
+      "title": "Silly Billy",
+      "description": "Play the App Storage-hosted original Silly Billy browser build.",
+      "entry": "/fnf-assets/runtime/mods/silly-billy/index.html",
+      "accent": "from-purple-600 to-pink-500",
+      "icon": "🪞"
+    },
+    {
+      "id": "the-impossible-trio",
+      "title": "The Impossible Trio",
+      "description": "Play the App Storage-hosted The Impossible Trio browser build.",
+      "entry": "/fnf-assets/runtime/mods/the-impossible-trio/index.html",
+      "accent": "from-cyan-600 to-indigo-900",
+      "icon": "🎭"
+    },
+    {
+      "id": "touhou",
+      "title": "Fox's Touhou Pack",
+      "description": "Locally hosted HTML5 mod build.",
+      "entry": "/fnf-assets/touhou/index.html",
+      "accent": "from-indigo-600 to-blue-950",
+      "icon": "🎤"
+    },
+    {
+      "id": "arcade-showdown",
+      "title": "Arcade Showdown (Vs. Kapi)",
+      "description": "Locally hosted HTML5 mod build.",
+      "entry": "/fnf-assets/arcade-showdown/index.html",
+      "accent": "from-indigo-600 to-blue-950",
+      "icon": "🎤"
+    }
+  ]
+}
