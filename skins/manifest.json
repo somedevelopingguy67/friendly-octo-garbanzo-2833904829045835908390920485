@@ -1,341 +1,843 @@
 {
-  "41": {
-    "backgroundImage": "41.png",
-    "audio": "41.mp3"
-  },
-  "67": {
-    "audio": "67.mp3",
-    "backgroundImage": "67.png"
-  },
-  "notion": {
-    "audio": "The_Rare_Occasions_-_Notion_1784080221085.mp3",
-    "backgroundImage": "Screenshot_2026-07-14_140159_1784080201650.png"
-  },
-  "my_ordinary_life": {
-    "audio": "My_Ordinary_Life_(1)_1784127173045.mp3",
-    "backgroundImage": "Screenshot_2026-07-15_105102_1784127199129.png"
-  },
-  "after_dark": {
-    "backgroundVideo": "videoplayback_1784143996470.mp4"
-  },
-  "disco": {
-    "audio": "ReelAudio-46223_1758201182222.mp3"
-  },
-  "big_3": {
-    "backgroundVideo": "videoplayback_1787014522862.mp4"
-  },
-  "gio": {
-    "audio": "gio.mp3",
-    "backgroundImage": "gio.png"
-  },
-  "light": {
-    "audio": "light.mp3",
-    "backgroundImage": "light.png"
-  },
-  "iwishthatyouwouldnoticeme": {
-    "audio": "iwishthatyouwouldnoticeme.mp3",
-    "backgroundImage": "iwishthatyouwouldnoticeme.png"
-  },
-  "igetworseeveryday": {
-    "audio": "igetworseeveryday.mp3",
-    "backgroundImage": "igetworseeveryday.png"
-  },
-  "snowflake": {
-    "audio": "snowflakes_1777731661795.mp3",
-    "backgroundImage": "image_1777731953046.png"
-  },
-  "is_this_the_way": {
-    "audio": "isthisway.mp3",
-    "backgroundImage": "isthisway.jpeg"
-  },
-  "bedrott": {
-    "backgroundImage": "bedrott.jpeg",
-    "audio": "bedrott.mp3"
-  },
-  "rhetorical": {
-    "backgroundImage": "rhetorical.jpeg",
-    "audio": "rhetorical.mp3"
-  },
-  "hopeyouredoingwell": {
-    "audio": "hopeyouredoingwell67.mp3"
-  },
-  "yourbestnightmare": {
-    "audio": "yourbestnightmare.mp3",
-    "backgroundImage": "yourbestnightmare.jpg"
-  },
-  "hopesanddreams": {
-    "audio": "hopesanddreams.mp3",
-    "backgroundImage": "hopesanddreams.png"
-  },
-  "undead": {
-    "audio": "undead.mp3",
-    "backgroundImage": "undead.png"
-  },
-  "presence_hurting": {
-    "audio": "presence;_hurting_1783791165867.mp3",
-    "backgroundImage": "Screenshot_2026-07-11_131330_1783792158990.png"
-  },
-  "admin": {
-    "audio": "ReelAudio-93697 (2)_1760550079921.mp3",
-    "backgroundImage": "IMG_3038_1760550079921.jpeg"
-  },
-  "clock": {
-    "audio": "12.mp3",
-    "backgroundImage": "12.png"
-  },
-  "hasher": {
-    "audio": "hasher.mp3",
-    "backgroundImage": "hasher.png"
-  },
-  "Jackpot (Owner Version)": {
-    "audio": "jackpot.mp3",
-    "backgroundImage": "realjackpot1.png"
-  },
-  "archie_piggy": {
-    "audio": "Scary_Shanty_(Piggy_chase_theme)_1768868582603.mp3"
-  },
-  "delta_piggy": {
-    "audio": "Delta_Song_-_Piggy_Book_2_Chapter_11_1768875399853.mp3"
-  },
-  "imyourcaptainnow": {
-    "backgroundImage": "image_1778112577136.png",
-    "audio": "Im_Your_Captain_Now_(The_Ancients)_1778112635177.mp3"
-  },
-  "shucks": {
-    "backgroundImage": "shucks2.png",
-    "audio": "shucks.mp3"
-  },
-  "captain_trotter": {
-    "backgroundImage": "captain-trotter-bg.png",
-    "audio": "captain-trotter-audio.mp3"
-  },
-  "frostnaw": {
-    "backgroundImage": "Frostmaw_Icon_1777835454743.webp",
-    "audio": "frostnaw-audio.mp3"
-  },
-  "lepido": {
-    "backgroundVideo": "source_1784241036459.mp4"
-  },
-  "appointed_sovereign": {
-    "audio": "67boi_1760706430870.mp3"
-  },
-  "appointed_eclipse": {
-    "audio": "67boi_1760706430870.mp3"
-  },
-  "appointed_aurora": {
-    "audio": "67boi_1760706430870.mp3"
-  },
-  "no_escape": {
-    "audio": "no_escape_1784580854153.mp3",
-    "backgroundImage": "Screenshot_2026-07-18_190114_1784580864873.png"
-  },
-  "Jason": {
-    "audio": "Jason.mp3",
-    "backgroundImage": "Jason.png"
-  },
-  "sb": {
-    "audio": "sb.mp3",
-    "backgroundImage": "sb.png"
-  },
-  "brainrot": {
-    "audio": "brainrot.mp3",
-    "backgroundImage": "brainrot.png"
-  },
-  "city1": {
-    "audio": "city.mp3",
-    "backgroundImage": "city.png"
-  },
-  "burger": {
-    "audio": "burger.mp3",
-    "backgroundImage": "burger.png"
-  },
-  "sum": {
-    "audio": "sum2.mp3",
-    "backgroundImage": "sum.png"
-  },
-  "singing": {
-    "audio": "singingbird.mp3",
-    "backgroundImage": "singingbird.png"
-  },
-  "fah": {
-    "audio": "fah.mp3",
-    "backgroundImage": "fah.png"
-  },
-  "wallahi": {
-    "backgroundImage": "wall1.png",
-    "audio": "wall.mp3"
-  },
-  "jackpot": {
-    "backgroundImage": "jackpot.png",
-    "audio": "jackpot.mp3"
-  },
-  "Larp": {
-    "backgroundImage": "larp.png",
-    "audio": "larp.mp3"
-  },
-  "idk": {
-    "backgroundImage": "idkbro.png",
-    "audio": "idkbro.mp3"
-  },
-  "job": {
-    "backgroundImage": "job.png",
-    "audio": "job.mp3"
-  },
-  "kickback": {
-    "backgroundImage": "kickback.png",
-    "audio": "kickback.mp3"
-  },
-  "ultrakill": {
-    "backgroundImage": "ultrakill.png",
-    "audio": "ultrakill.mp3"
-  },
-  "thickofit": {
-    "backgroundImage": "thickofit.png",
-    "audio": "thickofit.mp3"
-  },
-  "ultrakill2": {
-    "backgroundImage": "ultrakill2.png",
-    "audio": "ultrakill2.mp3"
-  },
-  "kaneki": {
-    "backgroundImage": "kaneki.png",
-    "audio": "kaneki.mp3"
-  },
-  "dexter": {
-    "backgroundImage": "dexter.png",
-    "audio": "dexter.mp3"
-  },
-  "sbr": {
-    "backgroundImage": "sbr.png",
-    "audio": "sbr.mp3"
-  },
-  "hound": {
-    "backgroundImage": "hound.png",
-    "audio": "hound.mp3"
-  },
-  "josuke": {
-    "backgroundImage": "josuke.png",
-    "audio": "josuke.mp3"
-  },
-  "negativeb": {
-    "backgroundImage": "negativeb.png",
-    "audio": "negativeb.mp3"
-  },
-  "screenshot": {
-    "backgroundImage": "screenshot.jpg",
-    "audio": "screenshot.mp3"
-  },
-  "oshinoko": {
-    "backgroundImage": "aqua.png",
-    "audio": "aqua.mp3"
-  },
-  "lonestartick": {
-    "backgroundVideo": "video.mp4"
-  },
-  "bts_uneasy_urgency": {
-    "audio": "Official_Piggy__Book_2_Soundtrack___Chapter_9_Uneasy_Urgency_1780243485800.mp3",
-    "backgroundImage": "image_1780248080350.png"
-  },
-  "bts_yara_yara": {
-    "audio": "YARA_YARA_PHONK_(TOM_SUIT_PHONK)_SLOWED_TO_PERFECTION._BEST_PA_1780448307130.mp3",
-    "backgroundImages": [
-      "Screenshot_2026-06-01_171832_1780448737827.png",
-      "Screenshot_2026-06-01_171840_1780448725852.png"
-    ]
-  },
-  "bts_limbus_compass": {
-    "audio": "Mili_-_Compass_[Limbus_Company]_1780836769266.mp3",
-    "backgroundImage": "CompassImage_1780836769263.png"
-  },
-  "bts_nothing": {
-    "audio": "Chudbob_Soypants_-_All_The_Things_She_Said___sped_up_+_pitch_u_1780932167140.mp3",
-    "backgroundImage": "image_1780933112156.png"
-  },
-  "bts_war": {
-    "audio": "War_1780932295457.mp3",
-    "backgroundImage": "Screenshot_2026-06-07_202828_1780932295457.png"
-  },
-  "bts_order": {
-    "audio": "Order_1780932882399.mp3",
-    "backgroundImage": "image_1780932924172.png"
-  },
-  "bts_tanjiro": {
-    "audio": "「Kamado_Tanjiro_no_Uta」Demon_Slayer__Kimetsu_no_Yaiba_(鬼滅の刃)_[_1781370876908.mp3",
-    "backgroundImage": "Screenshot_2026-06-07_194417_1780932431659.png"
-  },
-  "bts_apothecary": {
-    "audio": "The_Apothecary_Diaries_-_Opening___Hana_ni_Natte_1780932508283.mp3",
-    "backgroundImage": "Screenshot_2026-06-07_194155_1780932508285.png"
-  },
-  "bts_chud": {
-    "audio": "Fat_little_chud_1780932562669.mp3",
-    "backgroundImage": "Screenshot_2026-06-07_193925_1780932562669.png"
-  },
-  "bts_limbus_hero": {
-    "audio": "Mili_-_Hero_[Limbus_Company]_1780836701121.mp3",
-    "backgroundImage": "HeroImage_1780836701120.png"
-  },
-  "bts_young_girl_a": {
-    "audio": "椎名もた(siinamota)_-_Young_Girl_A___少女A_1781370848614.mp3",
-    "backgroundImage": "Screenshot_2026-06-12_123422_1781370861550.png"
-  },
-  "bts_hanabi": {
-    "audio": "ENDING_7___BLEACH___HANABI_by_Ikimonogakari___VIZ_1782431918636.mp3",
-    "backgroundImage": "Screenshot_2026-06-25_193050_1782431918675.png"
-  },
-  "bts_fairs": {
-    "audio": "Honesty_(Jersey_Club_Remix)_1782432076516.mp3",
-    "backgroundImages": [
-      "4979dcd5c373013a2f8ecd9af7e937d34f7572b2-2_1782432076517.jpg",
-      "4979dcd5c373013a2f8ecd9af7e937d34f7572b2-3_1782432076518.jpg"
-    ]
-  },
-  "bts_war_without_reason": {
-    "audio": "Heaven_Pierce_Her_-_War_Without_Reason_(ULTRAKILL_7-4_Theme)_1782431990360.mp3",
-    "backgroundImage": "Screenshot_2026-06-25_144420_1782431990373.png"
-  },
-  "bts_lethal_deal": {
-    "audio": "[Undertale__Something_New]_Lethal_Deal_-_[V2_Offical_Music]_1782432037330.mp3",
-    "backgroundImage": "Screenshot_2026-06-25_144033_1782432037330.png"
-  },
-  "bts_sunset_of_seven_suns": {
-    "backgroundVideo": "source_1782432249889.mp4"
-  },
-  "bts_spider_verse": {
-    "audio": "dl_1782432975010.mp3",
-    "backgroundImage": "4979dcd5c373013a2f8ecd9af7e937d34f7572b2-1_1782432975010.jpg"
-  },
-  "bts_born_of_a_star": {
-    "audio": "Born_of_a_Star_1782433044151.mp3",
-    "backgroundImage": "Screenshot_2026-06-25_141901_1782433044151.png"
-  },
-  "bts_tears_in_the_rain": {
-    "audio": "Undertale_-_Tears_in_the_Rain_[Neutral_run]_[My_Take]_1782433078270.mp3"
-  },
-  "bts_homer_barts_out": {
-    "backgroundVideo": "v12044gd0000d96bi9fog65vmg1temrg_1783792171396.mov"
-  },
-  "bts_folk_valley": {
-    "backgroundVideo": "ssstik.io_@_.gamerdj_1784222995961_1784247418554.mp4"
-  },
-  "bts_cant_fix_you": {
-    "audio": "I_Cant_Fix_You_(feat._Crusher-P)_1783175890005.mp3",
-    "backgroundImage": "Screenshot_2026-07-01_164810_1783175871774.png"
-  },
-  "bts_kraxicorde": {
-    "audio": "Kraxicorde_Kraken_Theme_Skin_-_Official_Soundtrack_-_Piggy_Rob_1784596474382.mp3",
-    "backgroundImage": "maxresdefault_1784596470141.jpg"
-  },
-  "bts_twins_carousel": {
-    "backgroundVideo": "original_1783812309262.mp4",
-    "variant-original": "original_1783812309262.mp4",
-    "variant-ultrakill": "ultrakill_1783812309260.mp4",
-    "variant-deltarune": "deltarune_1783812309260.mp4",
-    "variant-demon_slayer": "demon_slayer_1783812309261.mp4",
-    "variant-chainsaw_man": "chainsaw_man_1783812309261.mp4",
-    "variant-bleach": "bleach_1783812309261.mp4",
-    "variant-piggy": "piggy_1783812309261.mp4",
-    "variant-fnaf": "fnaf_(option_1)_1783812309262.mp4",
-    "variant-death_note": "death_note_1783812309262.mp4"
+  "version": 2,
+  "skins": {
+    "41": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "backgroundImage": "41.png",
+        "audio": "41.mp3"
+      },
+      "variants": {}
+    },
+    "67": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "audio": "67.mp3",
+        "backgroundImage": "67.png"
+      },
+      "variants": {}
+    },
+    "notion": {
+      "cost": 0,
+      "requirements": {
+        "requiresDiamondPurchase": true
+      },
+      "media": {
+        "audio": "The_Rare_Occasions_-_Notion_1784080221085.mp3",
+        "backgroundImage": "Screenshot_2026-07-14_140159_1784080201650.png"
+      },
+      "variants": {}
+    },
+    "my_ordinary_life": {
+      "cost": 0,
+      "requirements": {
+        "requiresDiamondPurchase": true,
+        "requiresPremiumPass": true
+      },
+      "media": {
+        "audio": "My_Ordinary_Life_(1)_1784127173045.mp3",
+        "backgroundImage": "Screenshot_2026-07-15_105102_1784127199129.png"
+      },
+      "variants": {}
+    },
+    "after_dark": {
+      "cost": 0,
+      "requirements": {
+        "requiresDiamondPurchase": true,
+        "requiresPremiumPass": true
+      },
+      "media": {
+        "backgroundVideo": "videoplayback_1784143996470.mp4"
+      },
+      "variants": {}
+    },
+    "disco": {
+      "cost": 888,
+      "requirements": {
+        "requiresDiscoEvent": true
+      },
+      "media": {
+        "audio": "ReelAudio-46223_1758201182222.mp3"
+      },
+      "variants": {}
+    },
+    "big_3": {
+      "cost": 0,
+      "requirements": {
+        "requiresBigThree": true
+      },
+      "media": {
+        "backgroundVideo": "videoplayback_1787014522862.mp4"
+      },
+      "variants": {}
+    },
+    "gio": {
+      "cost": 0,
+      "requirements": {
+        "requiresCoOwner": true
+      },
+      "media": {
+        "audio": "gio.mp3",
+        "backgroundImage": "gio.png"
+      },
+      "variants": {}
+    },
+    "light": {
+      "cost": 0,
+      "requirements": {
+        "requiresSpecificAccountId": 1
+      },
+      "media": {
+        "audio": "light.mp3",
+        "backgroundImage": "light.png"
+      },
+      "variants": {}
+    },
+    "iwishthatyouwouldnoticeme": {
+      "cost": 0,
+      "requirements": {
+        "requiresSpecificAccountId": 1
+      },
+      "media": {
+        "audio": "iwishthatyouwouldnoticeme.mp3",
+        "backgroundImage": "iwishthatyouwouldnoticeme.png"
+      },
+      "variants": {}
+    },
+    "igetworseeveryday": {
+      "cost": 0,
+      "requirements": {
+        "requiresSpecificAccountId": 1
+      },
+      "media": {
+        "audio": "igetworseeveryday.mp3",
+        "backgroundImage": "igetworseeveryday.png"
+      },
+      "variants": {}
+    },
+    "snowflake": {
+      "cost": 0,
+      "requirements": {
+        "requiresSpecificAccountId": 1
+      },
+      "media": {
+        "audio": "snowflakes_1777731661795.mp3",
+        "backgroundImage": "image_1777731953046.png"
+      },
+      "variants": {}
+    },
+    "is_this_the_way": {
+      "cost": 0,
+      "requirements": {
+        "requiresSpecificAccountId": 1
+      },
+      "media": {
+        "audio": "isthisway.mp3",
+        "backgroundImage": "isthisway.jpeg"
+      },
+      "variants": {}
+    },
+    "bedrott": {
+      "cost": 0,
+      "requirements": {
+        "requiresSpecificAccountId": 1,
+        "requiresOwner": true
+      },
+      "media": {
+        "backgroundImage": "bedrott.jpeg",
+        "audio": "bedrott.mp3"
+      },
+      "variants": {}
+    },
+    "rhetorical": {
+      "cost": 0,
+      "requirements": {
+        "requiresSpecificAccountId": 1,
+        "requiresOwner": true
+      },
+      "media": {
+        "backgroundImage": "rhetorical.jpeg",
+        "audio": "rhetorical.mp3"
+      },
+      "variants": {}
+    },
+    "hopeyouredoingwell": {
+      "cost": 0,
+      "requirements": {
+        "requiresSpecificAccountId": 1,
+        "requiresOwner": true
+      },
+      "media": {
+        "audio": "hopeyouredoingwell67.mp3"
+      },
+      "variants": {}
+    },
+    "yourbestnightmare": {
+      "cost": 0,
+      "requirements": {
+        "requiresCoOwner": true
+      },
+      "media": {
+        "audio": "yourbestnightmare.mp3",
+        "backgroundImage": "yourbestnightmare.jpg"
+      },
+      "variants": {}
+    },
+    "hopesanddreams": {
+      "cost": 0,
+      "requirements": {
+        "requiresAdmin": true
+      },
+      "media": {
+        "audio": "hopesanddreams.mp3",
+        "backgroundImage": "hopesanddreams.png"
+      },
+      "variants": {}
+    },
+    "undead": {
+      "cost": 0,
+      "requirements": {
+        "requiresSpecificAccountId": 1
+      },
+      "media": {
+        "audio": "undead.mp3",
+        "backgroundImage": "undead.png"
+      },
+      "variants": {}
+    },
+    "presence_hurting": {
+      "cost": 0,
+      "requirements": {
+        "requiresSpecificAccountId": 1
+      },
+      "media": {
+        "audio": "presence;_hurting_1783791165867.mp3",
+        "backgroundImage": "Screenshot_2026-07-11_131330_1783792158990.png"
+      },
+      "variants": {}
+    },
+    "admin": {
+      "cost": 0,
+      "requirements": {
+        "requiresAdmin": true
+      },
+      "media": {
+        "audio": "ReelAudio-93697 (2)_1760550079921.mp3",
+        "backgroundImage": "IMG_3038_1760550079921.jpeg"
+      },
+      "variants": {}
+    },
+    "clock": {
+      "cost": 0,
+      "requirements": {
+        "requiresAdmin": true
+      },
+      "media": {
+        "audio": "12.mp3",
+        "backgroundImage": "12.png"
+      },
+      "variants": {}
+    },
+    "hasher": {
+      "cost": 0,
+      "requirements": {
+        "requiresCoOwner": true
+      },
+      "media": {
+        "audio": "hasher.mp3",
+        "backgroundImage": "hasher.png"
+      },
+      "variants": {}
+    },
+    "Jackpot (Owner Version)": {
+      "cost": 0,
+      "requirements": {
+        "requiresSpecificAccountId": 1
+      },
+      "media": {
+        "audio": "jackpot.mp3",
+        "backgroundImage": "realjackpot1.png"
+      },
+      "variants": {}
+    },
+    "archie_piggy": {
+      "cost": 0,
+      "requirements": {
+        "requiresOwner": false
+      },
+      "media": {
+        "audio": "Scary_Shanty_(Piggy_chase_theme)_1768868582603.mp3"
+      },
+      "variants": {}
+    },
+    "delta_piggy": {
+      "cost": 0,
+      "requirements": {
+        "requiresOwner": false
+      },
+      "media": {
+        "audio": "Delta_Song_-_Piggy_Book_2_Chapter_11_1768875399853.mp3"
+      },
+      "variants": {}
+    },
+    "imyourcaptainnow": {
+      "cost": 0,
+      "requirements": {
+        "requiresSpecificAccountId": 1,
+        "requiresOwner": true
+      },
+      "media": {
+        "backgroundImage": "image_1778112577136.png",
+        "audio": "Im_Your_Captain_Now_(The_Ancients)_1778112635177.mp3"
+      },
+      "variants": {}
+    },
+    "shucks": {
+      "cost": 0,
+      "requirements": {
+        "requiresSpecificAccountId": 1,
+        "requiresOwner": true
+      },
+      "media": {
+        "backgroundImage": "shucks2.png",
+        "audio": "shucks.mp3"
+      },
+      "variants": {}
+    },
+    "captain_trotter": {
+      "cost": 0,
+      "requirements": {
+        "requiresSpecificAccountId": 1
+      },
+      "media": {
+        "backgroundImage": "captain-trotter-bg.png",
+        "audio": "captain-trotter-audio.mp3"
+      },
+      "variants": {}
+    },
+    "frostnaw": {
+      "cost": 0,
+      "requirements": {
+        "requiresSpecificAccountId": 1
+      },
+      "media": {
+        "backgroundImage": "Frostmaw_Icon_1777835454743.webp",
+        "audio": "frostnaw-audio.mp3"
+      },
+      "variants": {}
+    },
+    "lepido": {
+      "cost": 0,
+      "requirements": {
+        "requiresSpecificAccountId": 1
+      },
+      "media": {
+        "backgroundVideo": "source_1784241036459.mp4"
+      },
+      "variants": {}
+    },
+    "appointed_sovereign": {
+      "cost": 0,
+      "requirements": {
+        "requiresSpecificAccountId": 1.7976931348623157e+308
+      },
+      "media": {
+        "audio": "67boi_1760706430870.mp3"
+      },
+      "variants": {}
+    },
+    "appointed_eclipse": {
+      "cost": 0,
+      "requirements": {
+        "requiresSpecificAccountId": 1.7976931348623157e+308
+      },
+      "media": {
+        "audio": "67boi_1760706430870.mp3"
+      },
+      "variants": {}
+    },
+    "appointed_aurora": {
+      "cost": 0,
+      "requirements": {
+        "requiresSpecificAccountId": 1.7976931348623157e+308
+      },
+      "media": {
+        "audio": "67boi_1760706430870.mp3"
+      },
+      "variants": {}
+    },
+    "no_escape": {
+      "cost": 0,
+      "requirements": {
+        "requiresSpecificAccountId": 1
+      },
+      "media": {
+        "audio": "no_escape_1784580854153.mp3",
+        "backgroundImage": "Screenshot_2026-07-18_190114_1784580864873.png"
+      },
+      "variants": {}
+    },
+    "Jason": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "audio": "Jason.mp3",
+        "backgroundImage": "Jason.png"
+      },
+      "variants": {}
+    },
+    "sb": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "audio": "sb.mp3",
+        "backgroundImage": "sb.png"
+      },
+      "variants": {}
+    },
+    "brainrot": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "audio": "brainrot.mp3",
+        "backgroundImage": "brainrot.png"
+      },
+      "variants": {}
+    },
+    "city1": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "audio": "city.mp3",
+        "backgroundImage": "city.png"
+      },
+      "variants": {}
+    },
+    "burger": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "audio": "burger.mp3",
+        "backgroundImage": "burger.png"
+      },
+      "variants": {}
+    },
+    "sum": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "audio": "sum2.mp3",
+        "backgroundImage": "sum.png"
+      },
+      "variants": {}
+    },
+    "singing": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "audio": "singingbird.mp3",
+        "backgroundImage": "singingbird.png"
+      },
+      "variants": {}
+    },
+    "fah": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "audio": "fah.mp3",
+        "backgroundImage": "fah.png"
+      },
+      "variants": {}
+    },
+    "wallahi": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "backgroundImage": "wall1.png",
+        "audio": "wall.mp3"
+      },
+      "variants": {}
+    },
+    "jackpot": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "backgroundImage": "jackpot.png",
+        "audio": "jackpot.mp3"
+      },
+      "variants": {}
+    },
+    "Larp": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "backgroundImage": "larp.png",
+        "audio": "larp.mp3"
+      },
+      "variants": {}
+    },
+    "idk": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "backgroundImage": "idkbro.png",
+        "audio": "idkbro.mp3"
+      },
+      "variants": {}
+    },
+    "job": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "backgroundImage": "job.png",
+        "audio": "job.mp3"
+      },
+      "variants": {}
+    },
+    "kickback": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "backgroundImage": "kickback.png",
+        "audio": "kickback.mp3"
+      },
+      "variants": {}
+    },
+    "ultrakill": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "backgroundImage": "ultrakill.png",
+        "audio": "ultrakill.mp3"
+      },
+      "variants": {}
+    },
+    "thickofit": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "backgroundImage": "thickofit.png",
+        "audio": "thickofit.mp3"
+      },
+      "variants": {}
+    },
+    "ultrakill2": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "backgroundImage": "ultrakill2.png",
+        "audio": "ultrakill2.mp3"
+      },
+      "variants": {}
+    },
+    "kaneki": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "backgroundImage": "kaneki.png",
+        "audio": "kaneki.mp3"
+      },
+      "variants": {}
+    },
+    "dexter": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "backgroundImage": "dexter.png",
+        "audio": "dexter.mp3"
+      },
+      "variants": {}
+    },
+    "sbr": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "backgroundImage": "sbr.png",
+        "audio": "sbr.mp3"
+      },
+      "variants": {}
+    },
+    "hound": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "backgroundImage": "hound.png",
+        "audio": "hound.mp3"
+      },
+      "variants": {}
+    },
+    "josuke": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "backgroundImage": "josuke.png",
+        "audio": "josuke.mp3"
+      },
+      "variants": {}
+    },
+    "negativeb": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "backgroundImage": "negativeb.png",
+        "audio": "negativeb.mp3"
+      },
+      "variants": {}
+    },
+    "screenshot": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "backgroundImage": "screenshot.jpg",
+        "audio": "screenshot.mp3"
+      },
+      "variants": {}
+    },
+    "oshinoko": {
+      "cost": 6.767676767676768e+49,
+      "requirements": {},
+      "media": {
+        "backgroundImage": "aqua.png",
+        "audio": "aqua.mp3"
+      },
+      "variants": {}
+    },
+    "lonestartick": {
+      "cost": 67000,
+      "requirements": {},
+      "media": {
+        "backgroundVideo": "video.mp4"
+      },
+      "variants": {}
+    },
+    "bts_uneasy_urgency": {
+      "cost": 750000,
+      "requirements": {},
+      "media": {
+        "audio": "Official_Piggy__Book_2_Soundtrack___Chapter_9_Uneasy_Urgency_1780243485800.mp3",
+        "backgroundImage": "image_1780248080350.png"
+      },
+      "variants": {}
+    },
+    "bts_yara_yara": {
+      "cost": 6700000,
+      "requirements": {},
+      "media": {
+        "audio": "YARA_YARA_PHONK_(TOM_SUIT_PHONK)_SLOWED_TO_PERFECTION._BEST_PA_1780448307130.mp3",
+        "backgroundImages": [
+          "Screenshot_2026-06-01_171832_1780448737827.png",
+          "Screenshot_2026-06-01_171840_1780448725852.png"
+        ]
+      },
+      "variants": {}
+    },
+    "bts_limbus_compass": {
+      "cost": 1000000,
+      "requirements": {},
+      "media": {
+        "audio": "Mili_-_Compass_[Limbus_Company]_1780836769266.mp3",
+        "backgroundImage": "CompassImage_1780836769263.png"
+      },
+      "variants": {}
+    },
+    "bts_nothing": {
+      "cost": 750000,
+      "requirements": {},
+      "media": {
+        "audio": "Chudbob_Soypants_-_All_The_Things_She_Said___sped_up_+_pitch_u_1780932167140.mp3",
+        "backgroundImage": "image_1780933112156.png"
+      },
+      "variants": {}
+    },
+    "bts_war": {
+      "cost": 750000,
+      "requirements": {},
+      "media": {
+        "audio": "War_1780932295457.mp3",
+        "backgroundImage": "Screenshot_2026-06-07_202828_1780932295457.png"
+      },
+      "variants": {}
+    },
+    "bts_order": {
+      "cost": 750000,
+      "requirements": {},
+      "media": {
+        "audio": "Order_1780932882399.mp3",
+        "backgroundImage": "image_1780932924172.png"
+      },
+      "variants": {}
+    },
+    "bts_tanjiro": {
+      "cost": 800000,
+      "requirements": {},
+      "media": {
+        "audio": "「Kamado_Tanjiro_no_Uta」Demon_Slayer__Kimetsu_no_Yaiba_(鬼滅の刃)_[_1781370876908.mp3",
+        "backgroundImage": "Screenshot_2026-06-07_194417_1780932431659.png"
+      },
+      "variants": {}
+    },
+    "bts_apothecary": {
+      "cost": 750000,
+      "requirements": {},
+      "media": {
+        "audio": "The_Apothecary_Diaries_-_Opening___Hana_ni_Natte_1780932508283.mp3",
+        "backgroundImage": "Screenshot_2026-06-07_194155_1780932508285.png"
+      },
+      "variants": {}
+    },
+    "bts_chud": {
+      "cost": 600000,
+      "requirements": {},
+      "media": {
+        "audio": "Fat_little_chud_1780932562669.mp3",
+        "backgroundImage": "Screenshot_2026-06-07_193925_1780932562669.png"
+      },
+      "variants": {}
+    },
+    "bts_limbus_hero": {
+      "cost": 1000000,
+      "requirements": {},
+      "media": {
+        "audio": "Mili_-_Hero_[Limbus_Company]_1780836701121.mp3",
+        "backgroundImage": "HeroImage_1780836701120.png"
+      },
+      "variants": {}
+    },
+    "bts_young_girl_a": {
+      "cost": 750000,
+      "requirements": {},
+      "media": {
+        "audio": "椎名もた(siinamota)_-_Young_Girl_A___少女A_1781370848614.mp3",
+        "backgroundImage": "Screenshot_2026-06-12_123422_1781370861550.png"
+      },
+      "variants": {}
+    },
+    "bts_hanabi": {
+      "cost": 750000,
+      "requirements": {},
+      "media": {
+        "audio": "ENDING_7___BLEACH___HANABI_by_Ikimonogakari___VIZ_1782431918636.mp3",
+        "backgroundImage": "Screenshot_2026-06-25_193050_1782431918675.png"
+      },
+      "variants": {}
+    },
+    "bts_fairs": {
+      "cost": 500000,
+      "requirements": {},
+      "media": {
+        "audio": "Honesty_(Jersey_Club_Remix)_1782432076516.mp3",
+        "backgroundImages": [
+          "4979dcd5c373013a2f8ecd9af7e937d34f7572b2-2_1782432076517.jpg",
+          "4979dcd5c373013a2f8ecd9af7e937d34f7572b2-3_1782432076518.jpg"
+        ]
+      },
+      "variants": {}
+    },
+    "bts_war_without_reason": {
+      "cost": 750000,
+      "requirements": {},
+      "media": {
+        "audio": "Heaven_Pierce_Her_-_War_Without_Reason_(ULTRAKILL_7-4_Theme)_1782431990360.mp3",
+        "backgroundImage": "Screenshot_2026-06-25_144420_1782431990373.png"
+      },
+      "variants": {}
+    },
+    "bts_lethal_deal": {
+      "cost": 750000,
+      "requirements": {},
+      "media": {
+        "audio": "[Undertale__Something_New]_Lethal_Deal_-_[V2_Offical_Music]_1782432037330.mp3",
+        "backgroundImage": "Screenshot_2026-06-25_144033_1782432037330.png"
+      },
+      "variants": {}
+    },
+    "bts_sunset_of_seven_suns": {
+      "cost": 1000000,
+      "requirements": {},
+      "media": {
+        "backgroundVideo": "source_1782432249889.mp4"
+      },
+      "variants": {}
+    },
+    "bts_spider_verse": {
+      "cost": 600000,
+      "requirements": {},
+      "media": {
+        "audio": "dl_1782432975010.mp3",
+        "backgroundImage": "4979dcd5c373013a2f8ecd9af7e937d34f7572b2-1_1782432975010.jpg"
+      },
+      "variants": {}
+    },
+    "bts_born_of_a_star": {
+      "cost": 800000,
+      "requirements": {},
+      "media": {
+        "audio": "Born_of_a_Star_1782433044151.mp3",
+        "backgroundImage": "Screenshot_2026-06-25_141901_1782433044151.png"
+      },
+      "variants": {}
+    },
+    "bts_tears_in_the_rain": {
+      "cost": 500000,
+      "requirements": {},
+      "media": {
+        "audio": "Undertale_-_Tears_in_the_Rain_[Neutral_run]_[My_Take]_1782433078270.mp3"
+      },
+      "variants": {}
+    },
+    "bts_homer_barts_out": {
+      "cost": 850000,
+      "requirements": {},
+      "media": {
+        "backgroundVideo": "v12044gd0000d96bi9fog65vmg1temrg_1783792171396.mov"
+      },
+      "variants": {}
+    },
+    "bts_folk_valley": {
+      "cost": 670000,
+      "requirements": {},
+      "media": {
+        "backgroundVideo": "ssstik.io_@_.gamerdj_1784222995961_1784247418554.mp4"
+      },
+      "variants": {}
+    },
+    "bts_cant_fix_you": {
+      "cost": 2500000,
+      "requirements": {},
+      "media": {
+        "audio": "I_Cant_Fix_You_(feat._Crusher-P)_1783175890005.mp3",
+        "backgroundImage": "Screenshot_2026-07-01_164810_1783175871774.png"
+      },
+      "variants": {}
+    },
+    "bts_kraxicorde": {
+      "cost": 800000,
+      "requirements": {},
+      "media": {
+        "audio": "Kraxicorde_Kraken_Theme_Skin_-_Official_Soundtrack_-_Piggy_Rob_1784596474382.mp3",
+        "backgroundImage": "maxresdefault_1784596470141.jpg"
+      },
+      "variants": {}
+    },
+    "bts_twins_carousel": {
+      "cost": 4000000,
+      "requirements": {},
+      "media": {
+        "backgroundVideo": "original_1783812309262.mp4"
+      },
+      "variants": {
+        "original": "original_1783812309262.mp4",
+        "ultrakill": "ultrakill_1783812309260.mp4",
+        "deltarune": "deltarune_1783812309260.mp4",
+        "demon_slayer": "demon_slayer_1783812309261.mp4",
+        "chainsaw_man": "chainsaw_man_1783812309261.mp4",
+        "bleach": "bleach_1783812309261.mp4",
+        "piggy": "piggy_1783812309261.mp4",
+        "fnaf": "fnaf_(option_1)_1783812309262.mp4",
+        "death_note": "death_note_1783812309262.mp4"
+      }
+    }
   }
 }
