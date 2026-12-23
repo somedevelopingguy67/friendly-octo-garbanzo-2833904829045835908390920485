@@ -48648,7 +48648,7 @@ openfl_media_Sound.prototype = $extend(openfl_events_EventDispatcher.prototype,{
 		if(startTime == null) {
 			startTime = 0.0;
 		}
-		if(this.__buffer == null || openfl_media_SoundMixer.__soundChannels.length >= 32) {
+		if(this.__buffer == null || this.__buffer.get_src() == null || openfl_media_SoundMixer.__soundChannels.length >= 32) {
 			return null;
 		}
 		if(sndTransform == null) {
@@ -86798,6 +86798,12 @@ flixel_system_FlxSound.prototype = $extend(flixel_FlxBasic.prototype,{
 		flixel_FlxBasic.prototype.destroy.call(this);
 	}
 	,update: function(elapsed) {
+		if(this._length == 0 && this._sound != null) {
+			this._length = this._sound.get_length();
+			if(this._length > 0 && (this.endTime == null || this.endTime == 0)) {
+				this.endTime = this._length > 0 ? this._length : null;
+			}
+		}
 		if(this._channel == null) {
 			return;
 		}
@@ -86914,7 +86920,7 @@ flixel_system_FlxSound.prototype = $extend(flixel_FlxBasic.prototype,{
 		this.set_exists(true);
 		this.onComplete = OnComplete;
 		this._length = this._sound == null ? 0 : this._sound.get_length();
-		this.endTime = this._length;
+		this.endTime = this._length > 0 ? this._length : null;
 		return this;
 	}
 	,proximity: function(X,Y,TargetObject,Radius,Pan) {
@@ -119687,7 +119693,7 @@ lime_media_AudioBuffer.fromBase64 = function(base64String) {
 		base64String = "data:" + lime_media_AudioBuffer.__getCodec(lime__$internal_format_Base64.decode(base64String)) + ";base64," + base64String;
 	}
 	var audioBuffer = new lime_media_AudioBuffer();
-	audioBuffer.set_src(new Howl({ src : [base64String], html5 : true, preload : false}));
+	audioBuffer.set_src(new Howl({ src : [base64String], html5 : true, preload : true}));
 	return audioBuffer;
 };
 lime_media_AudioBuffer.fromBytes = function(bytes) {
@@ -119695,7 +119701,7 @@ lime_media_AudioBuffer.fromBytes = function(bytes) {
 		return null;
 	}
 	var audioBuffer = new lime_media_AudioBuffer();
-	audioBuffer.set_src(new Howl({ src : ["data:" + lime_media_AudioBuffer.__getCodec(bytes) + ";base64," + lime__$internal_format_Base64.encode(bytes)], html5 : true, preload : false}));
+	audioBuffer.set_src(new Howl({ src : ["data:" + lime_media_AudioBuffer.__getCodec(bytes) + ";base64," + lime__$internal_format_Base64.encode(bytes)], html5 : true, preload : true}));
 	return audioBuffer;
 };
 lime_media_AudioBuffer.fromFile = function(path) {
@@ -119703,12 +119709,12 @@ lime_media_AudioBuffer.fromFile = function(path) {
 		return null;
 	}
 	var audioBuffer = new lime_media_AudioBuffer();
-	audioBuffer.__srcHowl = new Howl({ src : [path], preload : false});
+	audioBuffer.__srcHowl = new Howl({ src : [path], preload : true});
 	return audioBuffer;
 };
 lime_media_AudioBuffer.fromFiles = function(paths) {
 	var audioBuffer = new lime_media_AudioBuffer();
-	audioBuffer.__srcHowl = new Howl({ src : paths, preload : false});
+	audioBuffer.__srcHowl = new Howl({ src : paths, preload : true});
 	return audioBuffer;
 };
 lime_media_AudioBuffer.fromVorbisFile = function(vorbisFile) {
@@ -119816,7 +119822,7 @@ lime_media_AudioBuffer.prototype = {
 	,__srcSound: null
 	,__srcVorbisFile: null
 	,dispose: function() {
-		this.__srcHowl.unload();
+		if(this.__srcHowl != null) this.__srcHowl.unload();
 	}
 	,get_src: function() {
 		return this.__srcHowl;
@@ -123844,7 +123850,15 @@ lime_utils_AssetLibrary.prototype = {
 		} else {
 			lime_utils_Log.warn("Could not load \"" + id + "\"",{ fileName : "lime/utils/AssetLibrary.hx", lineNumber : 869, className : "lime.utils.AssetLibrary", methodName : "loadAudioBuffer_onError"});
 		}
-		this.loadAudioBuffer_onComplete(id,new lime_media_AudioBuffer());
+		var __fallback = new lime_media_AudioBuffer();
+		try {
+			var __path = this.getPath(id);
+			if(__path != null) {
+				__fallback.__srcHowl = new Howl({ src : [__path], preload : true});
+			}
+		} catch( _g ) {
+		}
+		this.loadAudioBuffer_onComplete(id,__fallback);
 	}
 	,loadBytes_onComplete: function(id,bytes) {
 		this.cachedBytes.h[id] = bytes;
