@@ -19,6 +19,16 @@
       },
       "variants": {}
     },
+    "memory": {
+      "cost": 0,
+      "requirements": {
+        "requiresOG": true
+      },
+      "media": {
+        "backgroundVideo": "memory_1785000000000.mp4"
+      },
+      "variants": {}
+    },
     "notion": {
       "cost": 0,
       "requirements": {
