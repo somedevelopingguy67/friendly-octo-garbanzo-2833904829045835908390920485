@@ -19,6 +19,14 @@
       },
       "variants": {}
     },
+    "subterfuge": {
+      "cost": 24000000,
+      "requirements": {},
+      "media": {
+        "backgroundVideo": "subterfuge_1798732800000.mp4"
+      },
+      "variants": {}
+    },
     "memory": {
       "cost": 0,
       "requirements": {
